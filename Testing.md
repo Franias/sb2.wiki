@@ -22,6 +22,8 @@ and download the latest release.
 
 >     java -cp soma-0.0.<RELEASE NUMBER>-SNAPSHOT.jar s2b.tst.soma.App
 # Input 
+## # Tests Cases
+### Test Case 001
 |Imput|Result|
 | ------ | ------- |
 |type 0 first| |
