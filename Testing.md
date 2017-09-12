@@ -24,7 +24,8 @@ and download the latest release.
 # Input 
 ## # Tests Cases
 ### Test Case 001
-|Imput|Result|
+|Action|Expected|
 | ------ | ------- |
-|type 0 first| |
-|type 0 second| 0|
+|type '0' in first| |
+|type '0' in second| SUM= 0,00|
+### Test Case 002
