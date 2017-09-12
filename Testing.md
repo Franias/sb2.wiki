@@ -29,3 +29,7 @@ and download the latest release.
 |type '0' in first| |
 |type '0' in second| SUM= 0,00|
 ### Test Case 002
+|Action|Expected|
+| ------ | ------- |
+|type '0' in first| |
+|type '0' in second|SUM= 1,00|
