@@ -1,7 +1,23 @@
-Install java
+# Install Java
 
-Get latest release
+Open Windows PowerShell and type:
 
-Run
+> java -version
+If the message is similar to this one:
 
-Input test cases
+java version "1.8.0_144"
+Java(TM) SE Runtime Environment (build 1.8.0_144-b01)
+Java HotSpot(TM) 64-Bit Server VM (build 25.144-b01, mixed mode)
+Go to the next step. If Java is not installed, abort this testing!
+
+# Get latest release
+
+# Go to:
+
+https://github.com/masmangan/friendly-computing-machine/releases
+and download the latest release.
+
+# Run
+
+> java -cp sum-0.0.1-SNAPSHOT.jar s2b.tst.sum.App
+# Input
