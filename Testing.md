@@ -20,5 +20,5 @@ and download the latest release.
 
 # Run
 
-> java -cp soma-0.0.< RELEASE NUMBER >-SNAPSHOT.jar s2b.tst.soma.App
+>     java -cp soma-0.0.< RELEASE NUMBER >-SNAPSHOT.jar s2b.tst.soma.App
 # Input tests
