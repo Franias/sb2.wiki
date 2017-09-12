@@ -14,7 +14,7 @@ Go to the next step. If Java is not installed, abort this testing!
 
 # Go to:
 
-https://github.com/masmangan/friendly-computing-machine/releases
+https://github.com/Franias/sb2/releases
 and download the latest release.
 
 # Run
