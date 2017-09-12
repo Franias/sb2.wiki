@@ -25,5 +25,4 @@ and download the latest release.
 |Imput|Result|
 | ------ | ------- |
 |type 0 first| |
-| ------ | ------- |
-|type 0 second| |
+|type 0 second| 0|
