@@ -38,8 +38,9 @@ and download the latest release.
 |Action|Expected|
 | ------ | ------- |
 |type '-10' in first| |
-|type '0' in second| SUM= 0,00|
+|type '0' in second| ERRO|
 ### Test Case 004
+For tests with decimal numbers its necessary use ',' for Windowns in PT, our '.' for Windowns in EN.
 |Action|Expected|
 | ------ | ------- |
 |type '0.5' in first| |
@@ -48,4 +49,4 @@ and download the latest release.
 |Action|Expected|
 | ------ | ------- |
 |type '0' in first| |
-|type '-10' in second| SUM= 0,00|
+|type '-10' in second| ERRO|
