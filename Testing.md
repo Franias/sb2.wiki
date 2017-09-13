@@ -28,8 +28,24 @@ and download the latest release.
 | ------ | ------- |
 |type '0' in first| |
 |type '0' in second| SUM= 0,00|
+(segue testes para completar)
 ### Test Case 002
 |Action|Expected|
 | ------ | ------- |
 |type '0' in first| |
 |type '0' in second|SUM= 1,00|
+### Test Case 003
+|Action|Expected|
+| ------ | ------- |
+|type '-10' in first| |
+|type '0' in second| SUM= 0,00|
+### Test Case 004
+|Action|Expected|
+| ------ | ------- |
+|type '0.5' in first| |
+|type '0.5' in second| SUM= 0,00|
+### Test Case 005
+|Action|Expected|
+| ------ | ------- |
+|type '0' in first| |
+|type '-10' in second| SUM= 0,00|
