@@ -40,7 +40,7 @@ and download the latest release.
 |type '-10' in first| |
 |type '0' in second| ERRO|
 ### Test Case 004
-For tests with decimal numbers its necessary use ',' for Windowns in PT, our '.' for Windowns in EN.
+For tests with decimal numbers its necessary use ',' for Windowns in PT, or '.' for Windowns in EN.
 
 |Action|Expected|
 | ------ | ------- |
