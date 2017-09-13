@@ -33,7 +33,7 @@ and download the latest release.
 |Action|Expected|
 | ------ | ------- |
 |type '0' in first| |
-|type '0' in second|SUM= 1,00|
+|type '1' in second|SUM= 1,00|
 ### Test Case 003
 |Action|Expected|
 | ------ | ------- |
