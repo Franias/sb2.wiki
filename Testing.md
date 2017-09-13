@@ -41,6 +41,7 @@ and download the latest release.
 |type '0' in second| ERRO|
 ### Test Case 004
 For tests with decimal numbers its necessary use ',' for Windowns in PT, our '.' for Windowns in EN.
+
 |Action|Expected|
 | ------ | ------- |
 |type '0.5' in first| |
